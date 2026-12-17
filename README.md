@@ -1,9 +1,17 @@
 # Graphene Field-Effect Transistors (GFET) Nanobiosensors
 
+> **What:** A 3D TCAD model of a graphene field-effect transistor biosensor in Sentaurus SDE/SDevice (structure, mesh, Ti/Au contacts, Si3N4 masks, gate-voltage sweeps).
+>
+> **Result:** The gate sweep did not show graphene's ambipolar (V-shaped) curve. The deviation traces to the drift-diffusion model, which does not capture 2D-material physics; the model uses polysilicon as a stand-in for graphene.
+>
+> **Why it is useful:** a clear record of where standard TCAD stops working for 2D materials, and what a better model would need.
+>
+> **Run:** `sde_structure_mesh.scm` in Sentaurus SDE, then `sdevice_simulation.cmd` in SDevice.
+
 ## Abstract & Overview
 This project explores the design, theoretical modeling, and computational simulation of a **Graphene-based Nanobiosensor** using TCAD Sentaurus. Field-Effect Transistor (FET) biosensors leverage intrinsic charge properties of biomolecules to achieve label-free detection. 
 
-By replacing traditional silicon with a single-atomic-layer of Graphene—which has extraordinary electronic properties and high carrier mobility—the sensor achieves ultra-sensitivity. This research focuses on utilizing GFETs for the rapid and label-free detection of viral diseases, genetic variations, and biomarkers like Monoclonal antibodies (IgG) and alpha-fetoprotein (AFP).
+Graphene is a single atomic layer with very high carrier mobility, and graphene FETs in the literature reach very low detection limits. This research focuses on utilizing GFETs for the rapid and label-free detection of viral diseases, genetic variations, and biomarkers like Monoclonal antibodies (IgG) and alpha-fetoprotein (AFP).
 
 ## Computational Simulation (TCAD Sentaurus)
 
